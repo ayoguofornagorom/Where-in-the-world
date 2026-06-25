@@ -6,7 +6,7 @@ import countriesData from "../data.json";
 import type { Country } from "../types/country";
 
 const HomePagess: React.FC = () => {
-  const [allCountries, setAllcountries] = useState<Country[]>(
+  const [allCountries] = useState<Country[]>(
     countriesData as unknown as Country[],
   );
 
