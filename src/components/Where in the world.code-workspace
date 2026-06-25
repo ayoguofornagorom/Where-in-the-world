@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"name": "Where in the world",
+		"path": "../.."
+	},
+	{
+		"name": "design",
+		"path": "../../../../Downloads/rest-countries-api-with-color-theme-switcher-master/design"
+	}
+],
+  "settings": {}
+}
